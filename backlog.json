@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Restore unsaved gym session progress",
+      "what": "Implement logic in `GymSectionView.onAppear` to restore today's saved session data for the selected gym day.",
+      "why": "Prevents loss of unsaved progress for the current day's workout, improving continuity and reducing frustration.",
+      "ui_impact": "When returning to a gym day with an existing log for today, checkboxes, notes, and cardio fields will be pre-filled.",
+      "backend_impact": "Read from `GymStore.logs` to find today's log for the selected day.",
+      "file": "positive/Features/SectionDetail/Views/GymSectionView.swift",
+      "effort": "medium",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add haptic feedback for habit toggles",
+      "what": "Implement light haptic feedback (`UIImpactFeedbackGenerator(style: .light).impactOccurred()`) when a habit is toggled in `HabitRow`.",
+      "why": "Provides satisfying tactile feedback for a primary interaction, enhancing the user experience.",
+      "ui_impact": "No visual change; a subtle vibration will occur when a habit is tapped.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Views/HabitChecklistView.swift",
+      "effort": "small",
+      "priority": 6,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Hide decorative emoji from VoiceOver",
+      "what": "Add `accessibilityHidden(true)` to the emoji `Text(icon)` in `ContentCard` as its meaning is conveyed by the adjacent label.",
+      "why": "Prevents VoiceOver from redundantly announcing the emoji, improving clarity for visually impaired users.",
+      "ui_impact": "No visual change; VoiceOver will skip the emoji and read the meaningful label.",
+      "backend_impact": "None",
+      "file": "positive/Features/Home/Components/ContentCards.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
     }
   ]
 }
