@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Show loading indicator for journal photo",
+      "what": "Display a `ProgressView` in `JournalEditorView` while a selected image is loading.",
+      "why": "Provides immediate visual feedback, preventing user uncertainty during image processing.",
+      "ui_impact": "A small `ProgressView` will appear over the image area while it loads.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/JournalSectionView.swift",
+      "effort": "small",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Enhance accessibility for section pickers",
+      "what": "Add descriptive `accessibilityLabel` to icon and color selection buttons in `AddSectionSheet`.",
+      "why": "Improves usability for VoiceOver users, clearly communicating the purpose of each interactive element.",
+      "ui_impact": "No visual change; VoiceOver will announce specific icon/color names.",
+      "backend_impact": "None",
+      "file": "positive/Features/ControlCentre/Views/ControlCentreView.swift",
+      "effort": "small",
+      "priority": 3,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Activate Home 'Gallery' with emotion page",
+      "what": "Connect the 'Gallery' button on `HomeView` to present the existing `EmotionalPage` view as a full-screen modal.",
+      "why": "Fixes a non-functional button, providing relevant content and a direct entry point to a core app theme.",
+      "ui_impact": "Tapping the 'Gallery' button will present `EmotionalPage` full-screen, dismissible via swipe or button.",
+      "backend_impact": "None",
+      "file": "positive/Features/Home/Views/HomeView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
     }
   ]
 }
