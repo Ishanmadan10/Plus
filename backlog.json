@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State for NotesListView",
+      "what": "Replace the generic empty text with an illustration and clear guidance when no notes exist.",
+      "why": "Improves user orientation and prevents a jarring blank screen.",
+      "ui_impact": "Displays an icon, empty state title, and friendly helper text centered in the view.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/NotesListView.swift",
+      "effort": "small",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add Missing Haptic Feedback on Habit Toggles",
+      "what": "Add light impact haptic feedback when a user toggles a habit completion state.",
+      "why": "Provides tactile confirmation and increases perceived app responsiveness.",
+      "ui_impact": "Device vibrates lightly upon toggling any habit row.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Views/HabitChecklistView.swift",
+      "effort": "small",
+      "priority": 6,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add Accessibility Labels to Section Grid Cards",
+      "what": "Attach descriptive accessibility labels and traits to SectionCard items in ControlCentreView.",
+      "why": "Enables screen reader users to easily navigate and understand each space section and task count.",
+      "ui_impact": "VoiceOver correctly reads section name, title, and item count when focused.",
+      "backend_impact": "None",
+      "file": "positive/Features/ControlCentre/Views/ControlCentreView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
     }
   ]
 }
