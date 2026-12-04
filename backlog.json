@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State for Notes Lists",
+      "what": "Display a friendly empty state placeholder view when a section has no notes.",
+      "why": "Prevents a confusing blank screen when users browse sections with no saved notes.",
+      "ui_impact": "Shows a clean placeholder icon and message inside NotesListView.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/NotesListView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Fix Missing Empty State for Gym History",
+      "what": "Provide a clear instructional empty state when the user has not logged any workouts yet.",
+      "why": "Guides the user on how to populate their workout history instead of showing a blank screen.",
+      "ui_impact": "Visualizes a helpful icon and text when store.logs is empty in GymHistoryView.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymHistoryView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Improve Accessibility Labels in Control Centre",
+      "what": "Add explicit accessibility labels and traits to interactive grid cards in ControlCentreView.",
+      "why": "Ensures VoiceOver users can clearly understand and navigate app section cards.",
+      "ui_impact": "Improves screen reader announcements for section buttons.",
+      "backend_impact": "None",
+      "file": "positive/Features/ControlCentre/Views/ControlCentreView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
     }
   ]
 }
