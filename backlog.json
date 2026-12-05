@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State for Notes Lists",
+      "what": "Display a friendly empty state placeholder view when a section has no notes.",
+      "why": "Prevents a confusing blank screen when users browse sections without saved notes.",
+      "ui_impact": "Shows a note icon and 'No notes yet' message instead of empty space.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/NotesListView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add Missing Accessibility Labels to Control Centre",
+      "what": "Add explicit accessibility labels and traits to the SectionCard items in ControlCentreView.",
+      "why": "Ensures VoiceOver users can clearly understand section titles and item counts.",
+      "ui_impact": "Screen readers correctly announce section names and task counts.",
+      "backend_impact": "None",
+      "file": "positive/Features/ControlCentre/Views/ControlCentreView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add Haptic Feedback to Habit Checklist Toggles",
+      "what": "Incorporate light impact haptics when checking off a habit item.",
+      "why": "Provides tactile confirmation, significantly improving interaction satisfaction.",
+      "ui_impact": "Subtle physical click feel when toggling habit completion.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Views/HabitChecklistView.swift",
+      "effort": "small",
+      "priority": 6,
+      "status": "pending"
     }
   ]
 }
