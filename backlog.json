@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State for Notes Lists",
+      "what": "Display a friendly empty state view when a section has no saved notes.",
+      "why": "Users need clear guidance when a list is empty instead of facing a blank screen.",
+      "ui_impact": "Shows a subtle icon and explanatory text when note lists are empty.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/NotesListView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add Missing Accessibility Labels to Control Centre",
+      "what": "Add accessibility labels to custom buttons inside the Control Centre view.",
+      "why": "Screen reader users cannot identify icon-only section management buttons.",
+      "ui_impact": "Improves VoiceOver experience by reading descriptive labels for buttons.",
+      "backend_impact": "None",
+      "file": "positive/Features/ControlCentre/Views/ControlCentreView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add Haptic Feedback on Habit Toggle",
+      "what": "Trigger a light impact haptic feedback when toggling habits in the checklist.",
+      "why": "Provides tactile confirmation and boosts interaction delight for habit completion.",
+      "ui_impact": "Subtle vibration occurs when a user checks off a habit.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Stores/HabitStore.swift",
+      "effort": "small",
+      "priority": 6,
+      "status": "pending"
     }
   ]
 }
