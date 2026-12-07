@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State for Notes Lists",
+      "what": "Replace blank views in NotesListView with a proper empty state component.",
+      "why": "Users need clear visual feedback when no notes exist instead of a blank screen.",
+      "ui_impact": "Displays an icon and text message when note lists are empty.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/NotesListView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add Missing Accessibility Labels to Control Centre",
+      "what": "Add accessibility labels to custom section cards in ControlCentreView.",
+      "why": "VoiceOver users cannot identify section card titles and item counts without labels.",
+      "ui_impact": "Improves screen reader accessibility for section navigation cards.",
+      "backend_impact": "None",
+      "file": "positive/Features/ControlCentre/Views/ControlCentreView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add Impact Haptics to Grocery Selection",
+      "what": "Add light haptic feedback when tapping and selecting grocery items.",
+      "why": "Tactile feedback confirms item selection states during quick interactions.",
+      "ui_impact": "Provides physical confirmation when selecting grocery items.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GroceriesSectionView.swift",
+      "effort": "small",
+      "priority": 6,
+      "status": "pending"
     }
   ]
 }
