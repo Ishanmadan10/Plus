@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add empty state for Gym History",
+      "what": "Display a clear message when no gym sessions are logged.",
+      "why": "Users will understand where to find their logged workouts and how to start.",
+      "ui_impact": "A new view with text and an icon will appear in GymHistoryView when logs are empty.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymHistoryView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add empty state for Habits list",
+      "what": "Show a helpful message when no habits are created.",
+      "why": "Guides new users on how to add their first habit.",
+      "ui_impact": "A new view with text and an icon will appear in HabitChecklistView when habits are empty.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Views/HabitChecklistView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add empty state for Gym days",
+      "what": "Display a clear message when no workout days are set up.",
+      "why": "Users will understand how to add their first workout day.",
+      "ui_impact": "A new view with text and an icon will appear in GymSectionView when no days are configured.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymSectionView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
     }
   ]
 }
