@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State to Workout History",
+      "what": "Display a proper empty state view when workout history logs are completely empty.",
+      "why": "Prevents a confusing blank screen state and guides users to log their first workout.",
+      "ui_impact": "Shows a dumbbell illustration with descriptive text when no workout history exists.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymHistoryView.swift",
+      "effort": "small",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add Missing Accessibility Labels to Control Centre",
+      "what": "Add accessibility labels to custom interactive section cards in Control Centre.",
+      "why": "Improves screen reader accessibility for visually impaired users navigating app sections.",
+      "ui_impact": "VoiceOver correctly announces section names and task counts when focused.",
+      "backend_impact": "None",
+      "file": "positive/Features/ControlCentre/Views/ControlCentreView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add Haptic Feedback on Habit Toggle",
+      "what": "Add light impact haptic feedback when a habit checkbox is tapped and toggled.",
+      "why": "Provides tactile confirmation and boosts satisfaction when completing daily wellness goals.",
+      "ui_impact": "Subtle physical click feel when interacting with habits.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Views/HabitChecklistView.swift",
+      "effort": "small",
+      "priority": 6,
+      "status": "pending"
     }
   ]
 }
