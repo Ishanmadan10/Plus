@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State for Notes Lists",
+      "what": "Add an explicit empty state view to the NotesListView when no notes exist.",
+      "why": "Prevents a blank screen and guides the user on how to create their first note.",
+      "ui_impact": "Displays a subtle note icon and instructional text centered in the list container.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/NotesListView.swift",
+      "effort": "small",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add Missing Haptic Feedback on Task Actions",
+      "what": "Incorporate light impact feedback when checking or adding tasks.",
+      "why": "Enhances tactile confirmation and makes interactions feel more responsive.",
+      "ui_impact": "Visual changes trigger subtle device vibrations.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GenericChecklistTab.swift",
+      "effort": "small",
+      "priority": 6,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Improve Accessibility Labels in Section Grid",
+      "what": "Add accessibility labels to custom section grid buttons in ControlCentreView.",
+      "why": "Improves screen reader support for visually impaired users navigating sections.",
+      "ui_impact": "VoiceOver accurately reads out section titles and associated item counts.",
+      "backend_impact": "None",
+      "file": "positive/Features/ControlCentre/Views/ControlCentreView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
     }
   ]
 }
