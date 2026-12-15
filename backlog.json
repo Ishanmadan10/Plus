@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State for Notes Lists",
+      "what": "Display an informative empty state view when a section has no saved notes.",
+      "why": "Prevents users from facing a blank confusing screen when viewing an empty note list.",
+      "ui_impact": "Shows a centered icon and descriptive text when notes list is empty.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/NotesListView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add VoiceOver Accessibility Labels to Habit Rows",
+      "what": "Add explicit accessibility labels and traits to habit checklist items for screen readers.",
+      "why": "Enables visually impaired users to understand habit titles and completion states.",
+      "ui_impact": "No visual change, improves accessibility reading behavior.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Views/HabitChecklistView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add Haptic Feedback When Toggling Habits",
+      "what": "Trigger a light impact haptic feedback when a user checks off a habit.",
+      "why": "Provides tactile confirmation and increases micro-interaction satisfaction.",
+      "ui_impact": "No visual change, triggers device vibration feedback on toggle.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Stores/HabitStore.swift",
+      "effort": "small",
+      "priority": 6,
+      "status": "pending"
     }
   ]
 }
