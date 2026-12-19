@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State for Workout History View",
+      "what": "Display a friendly empty state illustration and message when no workout history exists.",
+      "why": "Prevents a blank, uninformative screen when users open their workout history for the first time.",
+      "ui_impact": "Shows a dumbbell icon and clear empty state message inside GymHistoryView.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymHistoryView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add Empty State for Notes List View",
+      "what": "Display a structured empty state view with an icon and text when a section has no notes.",
+      "why": "Enhances UX by clearly explaining why the notes list is empty instead of leaving it blank.",
+      "ui_impact": "Presents a clean empty state card layout within NotesListView.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/NotesListView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add Missing Empty State to Spirituality Section",
+      "what": "Display an instructional empty state view when no prayers or practices are listed.",
+      "why": "Guides the user on how to populate the view when the list is completely empty.",
+      "ui_impact": "Shows a sparkles icon and prompt to add prayers inside SpiritualitySectionView.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/SpiritualitySectionView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
     }
   ]
 }
