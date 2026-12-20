@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add empty state for Gym History",
+      "what": "Display a 'No sessions logged yet' message when the gym history is empty.",
+      "why": "Users will understand that they need to log a workout to see history.",
+      "ui_impact": "A new empty state view will appear in GymHistoryView when `store.logs` is empty.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymHistoryView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add empty state for Habits list",
+      "what": "Show an empty state message when there are no habits added.",
+      "why": "Guides users on how to start adding habits.",
+      "ui_impact": "A new empty state view will appear in HabitChecklistView when `store.habits` is empty.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Views/HabitChecklistView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add empty state for Grocery list",
+      "what": "Display a message when the grocery list is empty.",
+      "why": "Informs users how to add items to their grocery list.",
+      "ui_impact": "A new empty state view will appear in GroceriesSectionView when `items` is empty.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GroceriesSectionView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
     }
   ]
 }
