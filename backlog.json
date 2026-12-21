@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add empty state to Gym History view",
+      "what": "Display an informative empty state component when no workout logs exist.",
+      "why": "Prevents a blank screen and provides user guidance when opening workout history without data.",
+      "ui_impact": "Shows a dumbbell icon and a descriptive prompt instead of empty space.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymHistoryView.swift",
+      "effort": "small",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Improve VoiceOver accessibility for Section Cards",
+      "what": "Add explicit accessibility labels and hints to SectionCards in the Control Centre.",
+      "why": "Enables screen reader users to easily understand section titles and associated item counts.",
+      "ui_impact": "VoiceOver correctly announces section names and uncompleted items or status.",
+      "backend_impact": "None",
+      "file": "positive/Features/ControlCentre/Views/ControlCentreView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add haptic feedback on habit toggling",
+      "what": "Trigger a light impact haptic when a user checks off or unchecks a habit row.",
+      "why": "Provides tactile confirmation of user interaction, enhancing the perceived app quality.",
+      "ui_impact": "Subtle physical vibration when interacting with habit check buttons.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Views/HabitChecklistView.swift",
+      "effort": "small",
+      "priority": 6,
+      "status": "pending"
     }
   ]
 }
