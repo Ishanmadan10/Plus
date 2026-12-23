@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State to Workout History",
+      "what": "Display a polished empty state view when the workout history log list is completely empty.",
+      "why": "Informs users why the history view is blank instead of showing an abrupt empty screen.",
+      "ui_impact": "An icon, title, and descriptive guidance text appear centered when no gym logs exist.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymHistoryView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add Missing Empty State to Notes List",
+      "what": "Ensure the NotesListView gracefully presents a dedicated empty state when no notes are found.",
+      "why": "Provides clear UX guidance to users browsing an empty notes category instead of a void.",
+      "ui_impact": "A structured placeholder with a note icon and message displays when the notes collection is empty.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/NotesListView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add Tactile Haptic Feedback on Habit Toggle",
+      "what": "Trigger a light impact haptic generator feedback when checking off a habit row item.",
+      "why": "Enhances interaction delight and reinforces successful task completion physically.",
+      "ui_impact": "Subtle vibration feedback occurs immediately upon tapping any habit checklist row.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Views/HabitChecklistView.swift",
+      "effort": "small",
+      "priority": 6,
+      "status": "pending"
     }
   ]
 }
