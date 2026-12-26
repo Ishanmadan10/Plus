@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State for Workout History Screen",
+      "what": "Display a friendly empty state illustration and text when the gym history log is completely empty.",
+      "why": "Prevents a confusing blank screen when users navigate to their workout history before logging any sessions.",
+      "ui_impact": "Shows a dumbbell icon with a helpful message instead of an empty white or dark background list.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymHistoryView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add Dynamic Accessibility Labels to Habit Toggles",
+      "what": "Ensure habit row checkboxes include clear accessibility labels stating their completion status.",
+      "why": "Improves voiceover usability for visually impaired users managing daily wellness habits.",
+      "ui_impact": "No visual change, but screen readers properly announce habit completion states.",
+      "backend_impact": "None",
+      "file": "positive/Features/Habits/Views/HabitChecklistView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add Haptic Feedback When Saving Gym Sessions",
+      "what": "Trigger a light impact haptic generator feedback event when successfully saving a workout session.",
+      "why": "Provides tactile confirmation of successful data saving, reducing user uncertainty.",
+      "ui_impact": "Physical vibration feedback on button tap.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymSectionView.swift",
+      "effort": "small",
+      "priority": 6,
+      "status": "pending"
     }
   ]
 }
