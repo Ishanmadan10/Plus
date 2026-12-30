@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add Empty State for Notes Lists",
+      "what": "Display a friendly empty state view when a section has no saved notes.",
+      "why": "Improves user clarity and avoids blank screens when browsing notes.",
+      "ui_impact": "Shows a nice placeholder icon and text when note counts are zero.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/NotesListView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add Missing Empty State to Gym History",
+      "what": "Show a clear graphic and instructional text when no workout logs exist.",
+      "why": "Guides users on how to populate their workout history view.",
+      "ui_impact": "Visualizes an empty state instead of blank space in the history tab.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymHistoryView.swift",
+      "effort": "small",
+      "priority": 1,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Fix Empty State UI in Work Section Notes",
+      "what": "Provide a descriptive empty placeholder inside the Work section notes tab.",
+      "why": "Prevents user confusion when no recent notes are available in the Work section.",
+      "ui_impact": "Renders an instructional placeholder text instead of an empty bounding box.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/WorkSectionView.swift",
+      "effort": "small",
+      "priority": 2,
+      "status": "pending"
     }
   ]
 }
