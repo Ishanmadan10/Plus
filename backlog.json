@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add empty state to gym workout history",
+      "what": "Display a clean, informative empty state when no workout history logs are available.",
+      "why": "Prevents a blank screen and guides the user on how to populate their workout history.",
+      "ui_impact": "Shows a helpful icon and placeholder text when the history list is empty.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymHistoryView.swift",
+      "effort": "small",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add voiceover accessibility labels to day selector",
+      "what": "Add explicit accessibility labels and traits to the workout day selection chips.",
+      "why": "Ensures screen reader users can easily navigate and select different workout days.",
+      "ui_impact": "VoiceOver correctly reads out workout category names and selection states.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymSectionView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add loading state view for weather data",
+      "what": "Replace the simple text spinner with a polished skeleton loading indicator.",
+      "why": "Improves perceived performance and gives visual feedback during weather data fetching.",
+      "ui_impact": "Displays a smooth pulsating placeholder view in the header while loading weather.",
+      "backend_impact": "None",
+      "file": "positive/Features/Home/Views/HomeView.swift",
+      "effort": "small",
+      "priority": 5,
+      "status": "pending"
     }
   ]
 }
