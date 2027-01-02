@@ -157,6 +157,42 @@
       "effort": "small",
       "priority": 6,
       "status": "pending"
+    },
+    {
+      "id": "sug_014",
+      "title": "Add empty state to gym workout history",
+      "what": "Display a structured empty state view when the user has no logged workout history.",
+      "why": "Prevents a blank screen and provides clear user guidance when historical logs are empty.",
+      "ui_impact": "Shows a centered icon, title, and instructional subtitle inside GymHistoryView.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/GymHistoryView.swift",
+      "effort": "small",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "id": "sug_015",
+      "title": "Add empty state to notes list view",
+      "what": "Ensure a clean empty state with an icon and message is shown when a section has no saved notes.",
+      "why": "Informs the user why the list area is blank and maintains consistent empty UI patterns across the app.",
+      "ui_impact": "Displays a centered note icon and 'No notes yet' text inside NotesListView when notes are empty.",
+      "backend_impact": "None",
+      "file": "positive/Features/SectionDetail/Views/NotesListView.swift",
+      "effort": "small",
+      "priority": 2,
+      "status": "pending"
+    },
+    {
+      "id": "sug_016",
+      "title": "Add accessibility labels to custom buttons",
+      "what": "Add descriptive accessibility labels to interactive icon buttons in ControlCentreView.",
+      "why": "Improves screen reader support and ensures VoiceOver users can navigate the control center easily.",
+      "ui_impact": "No visual change, but assistive technologies will properly announce the edit and dismiss actions.",
+      "backend_impact": "None",
+      "file": "positive/Features/ControlCentre/Views/ControlCentreView.swift",
+      "effort": "small",
+      "priority": 4,
+      "status": "pending"
     }
   ]
 }
